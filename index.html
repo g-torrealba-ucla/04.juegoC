@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipos de Dominó</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <section id="integrantesForm">
+        <h3>Integrantes del equipo...</h3>
+        <label>Cédula 1:
+            <input type="number" id="integrantesForm_inCedula1"></input>
+        </label>
+        <label>Cédula 2:
+            <input type="number" id="integrantesForm_inCedula2"></input>
+        </label>
+        <button id="mainForm_btRegistrar">Registrar</button>
+    </section>
+    <script type="module">
+        import Cl_index from "./dist/Cl_index.js";
+        new Cl_index()
+    </script>
+</body>
+
+</html>
